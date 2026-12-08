@@ -1,9 +1,9 @@
 # Бейджи для README
 
-**287 готовых бейджей** в одном стиле, у каждого есть выбор из двух видов:
+**318 готовых бейджей** в одном стиле, у каждого есть выбор из двух видов:
 
-- **С иконкой**: настоящий логотип технологии (сейчас у 275 бейджей).
-- **С буквами**: значок из двух букв (есть у всех 287).
+- **С иконкой**: настоящий логотип технологии (сейчас у 298 бейджей).
+- **С буквами**: значок из двух букв (есть у всех 318).
 
 Это обычные SVG-файлы: они лежат в репозитории, не зависят от shields.io и не ломаются из-за «неизвестных иконок».
 
@@ -1161,6 +1161,110 @@
 
 </details>
 
+### Модели нейросетей
+
+| Название | С иконкой | С буквами |
+|---|---|---|
+| GPT-4o | <img src="badges/with-icon/ai-models/gpt-4o.svg" alt="GPT-4o" height="28" /> | <img src="badges/letters/ai-models/gpt-4o.svg" alt="GPT-4o" height="28" /> |
+| GPT-4.1 | <img src="badges/with-icon/ai-models/gpt-4-1.svg" alt="GPT-4.1" height="28" /> | <img src="badges/letters/ai-models/gpt-4-1.svg" alt="GPT-4.1" height="28" /> |
+| OpenAI o1 | <img src="badges/with-icon/ai-models/openai-o1.svg" alt="OpenAI o1" height="28" /> | <img src="badges/letters/ai-models/openai-o1.svg" alt="OpenAI o1" height="28" /> |
+| OpenAI o3 | <img src="badges/with-icon/ai-models/openai-o3.svg" alt="OpenAI o3" height="28" /> | <img src="badges/letters/ai-models/openai-o3.svg" alt="OpenAI o3" height="28" /> |
+| o4-mini | <img src="badges/with-icon/ai-models/openai-o4-mini.svg" alt="o4-mini" height="28" /> | <img src="badges/letters/ai-models/openai-o4-mini.svg" alt="o4-mini" height="28" /> |
+| Sora | <img src="badges/with-icon/ai-models/sora.svg" alt="Sora" height="28" /> | <img src="badges/letters/ai-models/sora.svg" alt="Sora" height="28" /> |
+| Whisper | <img src="badges/with-icon/ai-models/whisper.svg" alt="Whisper" height="28" /> | <img src="badges/letters/ai-models/whisper.svg" alt="Whisper" height="28" /> |
+| Claude Opus 4 | <img src="badges/with-icon/ai-models/claude-opus-4.svg" alt="Claude Opus 4" height="28" /> | <img src="badges/letters/ai-models/claude-opus-4.svg" alt="Claude Opus 4" height="28" /> |
+| Claude Sonnet 4 | <img src="badges/with-icon/ai-models/claude-sonnet-4.svg" alt="Claude Sonnet 4" height="28" /> | <img src="badges/letters/ai-models/claude-sonnet-4.svg" alt="Claude Sonnet 4" height="28" /> |
+| Claude 3.7 Sonnet | <img src="badges/with-icon/ai-models/claude-3-7-sonnet.svg" alt="Claude 3.7 Sonnet" height="28" /> | <img src="badges/letters/ai-models/claude-3-7-sonnet.svg" alt="Claude 3.7 Sonnet" height="28" /> |
+| Claude 3.5 Haiku | <img src="badges/with-icon/ai-models/claude-3-5-haiku.svg" alt="Claude 3.5 Haiku" height="28" /> | <img src="badges/letters/ai-models/claude-3-5-haiku.svg" alt="Claude 3.5 Haiku" height="28" /> |
+| Gemini 2.5 Pro | <img src="badges/with-icon/ai-models/gemini-2-5-pro.svg" alt="Gemini 2.5 Pro" height="28" /> | <img src="badges/letters/ai-models/gemini-2-5-pro.svg" alt="Gemini 2.5 Pro" height="28" /> |
+| Gemini 2.5 Flash | <img src="badges/with-icon/ai-models/gemini-2-5-flash.svg" alt="Gemini 2.5 Flash" height="28" /> | <img src="badges/letters/ai-models/gemini-2-5-flash.svg" alt="Gemini 2.5 Flash" height="28" /> |
+| Gemma 3 | <img src="badges/with-icon/ai-models/gemma-3.svg" alt="Gemma 3" height="28" /> | <img src="badges/letters/ai-models/gemma-3.svg" alt="Gemma 3" height="28" /> |
+| Veo 3 | <img src="badges/with-icon/ai-models/veo-3.svg" alt="Veo 3" height="28" /> | <img src="badges/letters/ai-models/veo-3.svg" alt="Veo 3" height="28" /> |
+| Imagen 3 | <img src="badges/with-icon/ai-models/imagen-3.svg" alt="Imagen 3" height="28" /> | <img src="badges/letters/ai-models/imagen-3.svg" alt="Imagen 3" height="28" /> |
+| Llama 4 | — | <img src="badges/letters/ai-models/llama-4.svg" alt="Llama 4" height="28" /> |
+| Llama 3.3 | — | <img src="badges/letters/ai-models/llama-3-3.svg" alt="Llama 3.3" height="28" /> |
+| DeepSeek-R1 | <img src="badges/with-icon/ai-models/deepseek-r1.svg" alt="DeepSeek-R1" height="28" /> | <img src="badges/letters/ai-models/deepseek-r1.svg" alt="DeepSeek-R1" height="28" /> |
+| DeepSeek-V3 | <img src="badges/with-icon/ai-models/deepseek-v3.svg" alt="DeepSeek-V3" height="28" /> | <img src="badges/letters/ai-models/deepseek-v3.svg" alt="DeepSeek-V3" height="28" /> |
+| Qwen 3 | <img src="badges/with-icon/ai-models/qwen-3.svg" alt="Qwen 3" height="28" /> | <img src="badges/letters/ai-models/qwen-3.svg" alt="Qwen 3" height="28" /> |
+| Qwen 2.5 Coder | <img src="badges/with-icon/ai-models/qwen-2-5-coder.svg" alt="Qwen 2.5 Coder" height="28" /> | <img src="badges/letters/ai-models/qwen-2-5-coder.svg" alt="Qwen 2.5 Coder" height="28" /> |
+| Mistral Large | <img src="badges/with-icon/ai-models/mistral-large.svg" alt="Mistral Large" height="28" /> | <img src="badges/letters/ai-models/mistral-large.svg" alt="Mistral Large" height="28" /> |
+| Codestral | <img src="badges/with-icon/ai-models/codestral.svg" alt="Codestral" height="28" /> | <img src="badges/letters/ai-models/codestral.svg" alt="Codestral" height="28" /> |
+| Grok 3 | — | <img src="badges/letters/ai-models/grok-3.svg" alt="Grok 3" height="28" /> |
+| FLUX.1 | — | <img src="badges/letters/ai-models/flux-1.svg" alt="FLUX.1" height="28" /> |
+| Midjourney | — | <img src="badges/letters/ai-models/midjourney.svg" alt="Midjourney" height="28" /> |
+| SDXL | <img src="badges/with-icon/ai-models/sdxl.svg" alt="SDXL" height="28" /> | <img src="badges/letters/ai-models/sdxl.svg" alt="SDXL" height="28" /> |
+| Kling | — | <img src="badges/letters/ai-models/kling.svg" alt="Kling" height="28" /> |
+| Suno | — | <img src="badges/letters/ai-models/suno.svg" alt="Suno" height="28" /> |
+| ElevenLabs | — | <img src="badges/letters/ai-models/elevenlabs.svg" alt="ElevenLabs" height="28" /> |
+
+<details><summary><b>Код: с иконками</b> (по одному бейджу на строку)</summary>
+
+```markdown
+![GPT-4o](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/gpt-4o.svg)
+![GPT-4.1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/gpt-4-1.svg)
+![OpenAI o1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/openai-o1.svg)
+![OpenAI o3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/openai-o3.svg)
+![o4-mini](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/openai-o4-mini.svg)
+![Sora](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/sora.svg)
+![Whisper](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/whisper.svg)
+![Claude Opus 4](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/claude-opus-4.svg)
+![Claude Sonnet 4](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/claude-sonnet-4.svg)
+![Claude 3.7 Sonnet](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/claude-3-7-sonnet.svg)
+![Claude 3.5 Haiku](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/claude-3-5-haiku.svg)
+![Gemini 2.5 Pro](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/gemini-2-5-pro.svg)
+![Gemini 2.5 Flash](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/gemini-2-5-flash.svg)
+![Gemma 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/gemma-3.svg)
+![Veo 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/veo-3.svg)
+![Imagen 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/imagen-3.svg)
+![DeepSeek-R1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/deepseek-r1.svg)
+![DeepSeek-V3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/deepseek-v3.svg)
+![Qwen 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/qwen-3.svg)
+![Qwen 2.5 Coder](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/qwen-2-5-coder.svg)
+![Mistral Large](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/mistral-large.svg)
+![Codestral](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/codestral.svg)
+![SDXL](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai-models/sdxl.svg)
+```
+
+</details>
+
+<details><summary><b>Код: с буквами</b> (по одному бейджу на строку)</summary>
+
+```markdown
+![GPT-4o](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/gpt-4o.svg)
+![GPT-4.1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/gpt-4-1.svg)
+![OpenAI o1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/openai-o1.svg)
+![OpenAI o3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/openai-o3.svg)
+![o4-mini](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/openai-o4-mini.svg)
+![Sora](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/sora.svg)
+![Whisper](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/whisper.svg)
+![Claude Opus 4](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/claude-opus-4.svg)
+![Claude Sonnet 4](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/claude-sonnet-4.svg)
+![Claude 3.7 Sonnet](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/claude-3-7-sonnet.svg)
+![Claude 3.5 Haiku](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/claude-3-5-haiku.svg)
+![Gemini 2.5 Pro](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/gemini-2-5-pro.svg)
+![Gemini 2.5 Flash](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/gemini-2-5-flash.svg)
+![Gemma 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/gemma-3.svg)
+![Veo 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/veo-3.svg)
+![Imagen 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/imagen-3.svg)
+![Llama 4](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/llama-4.svg)
+![Llama 3.3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/llama-3-3.svg)
+![DeepSeek-R1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/deepseek-r1.svg)
+![DeepSeek-V3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/deepseek-v3.svg)
+![Qwen 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/qwen-3.svg)
+![Qwen 2.5 Coder](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/qwen-2-5-coder.svg)
+![Mistral Large](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/mistral-large.svg)
+![Codestral](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/codestral.svg)
+![Grok 3](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/grok-3.svg)
+![FLUX.1](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/flux-1.svg)
+![Midjourney](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/midjourney.svg)
+![SDXL](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/sdxl.svg)
+![Kling](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/kling.svg)
+![Suno](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/suno.svg)
+![ElevenLabs](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/letters/ai-models/elevenlabs.svg)
+```
+
+</details>
+
 ## Структура папок
 
 ```text
@@ -1181,6 +1285,7 @@ badges/
     os-hardware/          # ОС и железо (12)
     design-media/         # Дизайн и медиа (14)
     platforms/            # Платформы и соцсети (18)
+    ai-models/            # Модели нейросетей (23)
   letters/           # версия с буквами (есть у всех)
     languages/            # Языки (34)
     world-languages/      # Языки мира (24)
@@ -1197,6 +1302,7 @@ badges/
     os-hardware/          # ОС и железо (12)
     design-media/         # Дизайн и медиа (14)
     platforms/            # Платформы и соцсети (19)
+    ai-models/            # Модели нейросетей (31)
 icons/               # исходные логотипы (SVG)
 ```
 
